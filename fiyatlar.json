@@ -1,0 +1,116 @@
+{
+  "v": 1,
+  "date": "2026-12-23",
+  "source": "hepsihal.com (marketfiyati.org.tr ve zincir market kayıtları)",
+  "prices": {
+    "Dana kıyma": {
+      "g": 0.825
+    },
+    "Kuşbaşı dana": {
+      "g": 0.875
+    },
+    "Tavuk göğsü": {
+      "g": 0.296
+    },
+    "Bütün tavuk": {
+      "adet": 160
+    },
+    "Yumurta": {
+      "adet": 6.3
+    },
+    "Süt": {
+      "su b.": 10.7
+    },
+    "Yoğurt": {
+      "g": 0.0689
+    },
+    "Beyaz peynir": {
+      "g": 0.249
+    },
+    "Domates": {
+      "adet": 12.9
+    },
+    "Kuru soğan": {
+      "adet": 5.13
+    },
+    "Sivri biber": {
+      "adet": 2.87
+    },
+    "Çarliston biber": {
+      "adet": 4.4
+    },
+    "Havuç": {
+      "adet": 5.35
+    },
+    "Patates": {
+      "adet": 6.72
+    },
+    "Limon": {
+      "adet": 4.68
+    },
+    "Mantar": {
+      "g": 0.216
+    },
+    "Brokoli": {
+      "g": 0.133
+    },
+    "Kabak": {
+      "adet": 28
+    },
+    "Salatalık": {
+      "adet": 13.1
+    },
+    "Muz": {
+      "adet": 16
+    },
+    "Nar": {
+      "adet": 23.8
+    },
+    "Bostan patlıcan": {
+      "adet": 34.3
+    },
+    "Pirinç": {
+      "su b.": 6.01,
+      "yemek k.": 0.422
+    },
+    "Pilavlık bulgur": {
+      "su b.": 6.5
+    },
+    "Köftelik bulgur": {
+      "su b.": 6.5
+    },
+    "Kırmızı mercimek": {
+      "su b.": 8.91
+    },
+    "Yeşil mercimek": {
+      "su b.": 11.6
+    },
+    "Nohut": {
+      "su b.": 10.4
+    },
+    "Kuru fasulye": {
+      "su b.": 13.2
+    },
+    "Un": {
+      "su b.": 4.05,
+      "yemek k.": 0.338
+    },
+    "Toz şeker": {
+      "su b.": 9.1,
+      "yemek k.": 0.575
+    },
+    "Ayçiçek yağı": {
+      "su b.": 17.6,
+      "yemek k.": 1.05
+    },
+    "Kuru kayısı": {
+      "g": 0.745
+    },
+    "Kuru incir": {
+      "g": 0.58
+    },
+    "Kuru üzüm": {
+      "g": 0.249
+    }
+  }
+}

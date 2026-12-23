@@ -1,0 +1,22 @@
+name: Fiyatları güncelle
+on:
+  schedule:
+    - cron: '23 5 * * 1' # Pazartesi 08.23 (Türkiye)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fiyat
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node guncelle.mjs
+      - name: Değiştiyse kaydet
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Haftalık fiyat güncellemesi"
+          git push
