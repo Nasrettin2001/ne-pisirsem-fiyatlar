@@ -1,19 +1,19 @@
 {
   "v": 1,
-  "date": "2026-12-23",
+  "date": "2026-12-28",
   "source": "hepsihal.com (marketfiyati.org.tr ve zincir market kayıtları)",
   "prices": {
     "Dana kıyma": {
-      "g": 0.825
+      "g": 0.761
     },
     "Kuşbaşı dana": {
       "g": 0.875
     },
     "Tavuk göğsü": {
-      "g": 0.296
+      "g": 0.334
     },
     "Bütün tavuk": {
-      "adet": 160
+      "adet": 216
     },
     "Yumurta": {
       "adet": 6.3
@@ -22,7 +22,7 @@
       "su b.": 10.7
     },
     "Yoğurt": {
-      "g": 0.0689
+      "g": 0.0666
     },
     "Beyaz peynir": {
       "g": 0.249
@@ -34,10 +34,10 @@
       "adet": 5.13
     },
     "Sivri biber": {
-      "adet": 2.87
+      "adet": 3
     },
     "Çarliston biber": {
-      "adet": 4.4
+      "adet": 4.2
     },
     "Havuç": {
       "adet": 5.35
@@ -49,10 +49,10 @@
       "adet": 4.68
     },
     "Mantar": {
-      "g": 0.216
+      "g": 0.198
     },
     "Brokoli": {
-      "g": 0.133
+      "g": 0.129
     },
     "Kabak": {
       "adet": 28
@@ -64,7 +64,7 @@
       "adet": 16
     },
     "Nar": {
-      "adet": 23.8
+      "adet": 22.4
     },
     "Bostan patlıcan": {
       "adet": 34.3
@@ -89,7 +89,7 @@
       "su b.": 10.4
     },
     "Kuru fasulye": {
-      "su b.": 13.2
+      "su b.": 16
     },
     "Un": {
       "su b.": 4.05,
@@ -110,7 +110,7 @@
       "g": 0.58
     },
     "Kuru üzüm": {
-      "g": 0.249
+      "g": 0.199
     }
   }
 }
